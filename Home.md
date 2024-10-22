@@ -12,3 +12,8 @@ Welcome to the LTV wiki!
 
 
 [Startup Landing Page _ SparkRockets.pdf](https://github.com/user-attachments/files/17479306/Startup.Landing.Page._.SparkRockets.pdf)
+
+
+BRAND GUIDE
+[Stackshare_BrandBook.pdf](https://github.com/user-attachments/files/17479600/Stackshare_BrandBook.pdf)
+
